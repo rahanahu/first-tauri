@@ -11,7 +11,7 @@ jobs:
   smoke-test:
     runs-on: github-actions-runner
     container:
-      image: ghcr.io/devcontainers/base:ubuntu
+      image: ghcr.io/devcontainers/base:ubuntu-22.04
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
